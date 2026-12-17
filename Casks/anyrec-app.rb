@@ -1,6 +1,6 @@
 cask "anyrec-app" do
-  version "0.15.0"
-  sha256 "c51f70be94d1ab66bf2212f0cdd8b7826c0f69335106711ecbfaba210ff51d28"
+  version "0.16.0"
+  sha256 "f832d874737602bc6776495f4a2c4cc8066749b7a8656027043da5b2be7030e7"
 
   url "https://github.com/doruchiulan/anyrec/releases/download/v#{version}/AnyRec-#{version}.dmg"
   name "AnyRec"
